@@ -1,6 +1,6 @@
 /**
  * The metamodel itself, as an AST.
- * @type unknown
+ * @type {unknown}
  */
 export const metaModelAst: unknown;
 import metaModelCto = require("./metamodel.js");

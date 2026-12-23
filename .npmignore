@@ -30,6 +30,7 @@ lib-cov
 .eslint.yml
 .eslintignore
 .eslintrc.yml
+eslint.config.js
 .tern-project
 
 # test directory

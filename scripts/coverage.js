@@ -24,7 +24,7 @@ const path = require('path');
 const copyFilePromise = util.promisify(fs.copyFile);
 const glob = require('glob');
 
-// eslint-disable-next-line require-jsdoc
+// eslint-disable-next-line jsdoc/require-jsdoc
 function copyFiles(files, destDir) {
     if (!fs.existsSync('coverage')) {
         fs.mkdirSync('coverage');
